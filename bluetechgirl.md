@@ -1,1 +1,1 @@
-3:49pm 10/26/15: changed some formating in the pseudocode so it didn't go off my screen
+3:49pm 10/26/15: changed some formating in the pseudocode for the light sensor so it didn't go off my screen
