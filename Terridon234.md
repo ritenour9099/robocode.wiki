@@ -1,0 +1,1 @@
+10/28/15 3:15 pm- I added the Initial Person Rescue file with the code I made so far. The code moves the robot to the left.
