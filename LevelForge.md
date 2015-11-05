@@ -2,6 +2,8 @@
 
 10/26/15: Added the pseudocode for the functions related to the autonomous mode button pressing. This includes the function to differentiate between red and blue, and then the functions to push the left and right buttons.
 
-10/28/15: Added the first half of the example code for programmers to use as reference at their leasiure.
+10/28/15: Added the first half of the example code for programmers to use as reference at their leisure.
 
 11/4/15: Finished up the example code document.
+
+11/5/15: Added the method to park in the mountain high zone.
