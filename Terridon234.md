@@ -1,1 +1,3 @@
-10/28/15 3:15 pm- I added the Initial Person Rescue file with the code I made so far. The code moves the robot to the left.
+10/28/15 3:15 pm- I added the Initial Person Rescue file with the code I made so far. The code moves the robot to the left, makes it move forward to the bucket, stops,dumps the "people" into the bucket, backs up a little, and then lowers the scoop to the ground.
+
+11/5/15 3:28 pm- I added the Initial Person Rescue NoScoopFile with the code where the robot turns left, moves forward to the bucket, stops, lowers the "people" into the bucket, moves back a bit, and the scoop is left in the air perpendicular(somewhat) to the buttons.
