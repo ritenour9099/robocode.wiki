@@ -7,3 +7,5 @@
 11/4/15: Finished up the example code document.
 
 11/5/15: Added the method to park in the mountain high zone.
+
+11/8/15: Went through all current methods and tweaked their syntax a bit and reformatted some of the code to read easier, no major changes (Even if they look major). Also made the blue counterparts for the initial person rescue.
