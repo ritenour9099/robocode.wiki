@@ -6,3 +6,5 @@
 
 3:42pm: added some variables for red, blue, and green. the plan is to check for a large 
 blue value or a large red value in an if else statement
+
+3:50pm: changed the variables to float variables 
