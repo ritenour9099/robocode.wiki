@@ -10,3 +10,5 @@ blue value or a large red value in an if else statement
 3:50pm: changed the variables to float variables 
 
 11/11/15 7:52am: added an incomplete if else statement 
+
+3:06pm: added an opmode variable, added missing semicolons, added code to check the color values
