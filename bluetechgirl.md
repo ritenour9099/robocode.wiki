@@ -12,3 +12,7 @@ blue value or a large red value in an if else statement
 11/11/15 7:52am: added an incomplete if else statement 
 
 3:06pm: added an opmode variable, added missing semicolons, added code to check the color values
+
+3:20pm: i added the opmode functions, i also decided the if else statements should go in the
+opmode functions, i added an if else statement to the main code to take the opmode
+and make a decision about which function to call
