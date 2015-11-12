@@ -19,3 +19,6 @@ and make a decision about which function to call
 
 11/12/15 3:36pm: i changed the string for the opmode check code to BLUE and RED so not to 
 conflict with the color variables blue and red
+
+3:45pm: i added a piece of code from the adafruit example that i think is necessary
+for the light sensor to work. the code is for the led channel 
