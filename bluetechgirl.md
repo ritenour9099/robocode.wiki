@@ -16,3 +16,6 @@ blue value or a large red value in an if else statement
 3:20pm: i added the opmode functions, i also decided the if else statements should go in the
 opmode functions, i added an if else statement to the main code to take the opmode
 and make a decision about which function to call
+
+11/12/15 3:36pm: i changed the string for the opmode check code to BLUE and RED so not to 
+conflict with the color variables blue and red
