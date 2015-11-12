@@ -3,3 +3,9 @@
 11/5/15 3:28 pm- I added the Initial Person Rescue NoScoopFile with the code where the robot turns left, moves forward to the bucket, stops, lowers the "people" into the bucket, moves back a bit, and the scoop is left in the air perpendicular(somewhat) to the buttons.
 
 11/9/15 3:29 pm- I added the Beacon repair Zone Path (Red) file with a code that makes the robot move forward, stop, turn left in the direction of the Beacon Repair Zone, move forward to it, and then stop in the zone with the scoop in direction of the light sensor box.
+
+11/12/15 3:05 pm- I edited the Beacon Repair Zone Path (Red) code to make it consume less time.
+
+11/12/15 3:08 pm- I added the Beacon Repair Zone Path (Blue) code, which is a copy if the red file, except it turns right.
+
+
