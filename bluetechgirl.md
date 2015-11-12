@@ -22,3 +22,5 @@ conflict with the color variables blue and red
 
 3:45pm: i added a piece of code from the adafruit example that i think is necessary
 for the light sensor to work. the code is for the led channel 
+
+3:48pm i added a missing semicolon for the led channel code
