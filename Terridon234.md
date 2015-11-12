@@ -8,4 +8,5 @@
 
 11/12/15 3:08 pm- I added the Beacon Repair Zone Path (Blue) code, which is a copy if the red file, except it turns right.
 
+11/12/15 3:33 pm- I added the Alliance Goal Path, which makes the robot move and park into the red alliance goal from the central position in (x) amount of seconds.
 
