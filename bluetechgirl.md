@@ -24,3 +24,6 @@ conflict with the color variables blue and red
 for the light sensor to work. the code is for the led channel 
 
 3:48pm i added a missing semicolon for the led channel code
+
+11/16/15 3:24pm: made Opmode variable a global variable, we may have to change it to call Opmode 
+instead of create it so other files can use it
