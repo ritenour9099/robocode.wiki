@@ -27,3 +27,6 @@ for the light sensor to work. the code is for the led channel
 
 11/16/15 3:24pm: made Opmode variable a global variable, we may have to change it to call Opmode 
 instead of create it so other files can use it
+
+3:45pm: moved red_button and blue_button to before the main code. changed the functions to accept
+arguments 
