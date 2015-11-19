@@ -34,3 +34,5 @@ arguments
 11/19/15 3:34pm: added init function and motor variables
 
 3:43pm: removed String color in the color function declaration
+
+3:50pm: added code to import motor control 
