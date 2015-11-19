@@ -30,3 +30,5 @@ instead of create it so other files can use it
 
 3:45pm: moved red_button and blue_button to before the main code. changed the functions to accept
 arguments 
+
+11/19/15 3:34pm: added init function and motor variables
