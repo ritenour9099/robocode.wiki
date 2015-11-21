@@ -36,3 +36,6 @@ arguments
 3:43pm: removed String color in the color function declaration
 
 3:50pm: added code to import motor control 
+
+11/21/15: 9:15am: added " final double TREAD_MOTOR_PWR = 0.5; "to motor control variable 
+declaration code
