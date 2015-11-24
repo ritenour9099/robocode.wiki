@@ -40,4 +40,4 @@ arguments
 11/21/15: 9:15am: added " final double TREAD_MOTOR_PWR = 0.5; "to motor control variable 
 declaration code
 
-11/23/15 3:54pm changed things on Opmode variable and added motor control code
+11/23/15 3:54pm changed things on the Opmode variable and added motor control code
