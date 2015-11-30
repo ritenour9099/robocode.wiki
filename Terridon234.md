@@ -12,6 +12,6 @@
 
 11/12/15 3:36 pm- I added the Alliance Goal Path (Blue), which makes the robot move and park into the blue alliance goal from the central position in (x) amount of seconds.
 
-11/30/15 3:35 pm- I added the Autonomous Program which starts from the regular Red area. The Color differentiation program is not added. 
+11/30/15 3:35 pm- I added the Autonomous Program which starts from the regular Red area. The Color differentiation program is not added. Program is named AutoRedReg.
 
 
