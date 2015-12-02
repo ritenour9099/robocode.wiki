@@ -16,4 +16,6 @@
 
 12/2/15 3:16 pm- I added the Autonomous program which starts from the regular Blue area and ends in the blue high zone. The color differentiation program is not added. Program is named AutoBlueReg
 
-12/2/15 3:31 pm- I added the Autonomous program which starts from the alternative red area and ends in the red high zone. The color differentiation program is not added. Program is named AutoBlueAlt.
+12/2/15 3:31 pm- I added the Autonomous program which starts from the alternative red area and ends in the red high zone. The color differentiation program is not added. Program is named AutoRedAlt.
+
+12/2/15 3:31 pm- I added the Autonomous program which starts from the alternative blue area and ends in the blue high zone. The color differentiation program is not added. Program is named AutoBlueAlt.
