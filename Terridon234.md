@@ -24,4 +24,6 @@
 
 12/4/15 3:45 pm- I added the Autonomous Program called AutoBlueMountainPark. The color differentiation program is not added. It starts by going up the ramp to the high zone, then back down to central. It then does the initial person rescue and color differentiation, ending in the Beacon Repair Zone.
 
-12/4/15 3:45- 4:00 pm- I added Autonomous programs for the Alt versions of the MountainPark listed above. 
+12/4/15 3:45-4:00 pm- I added Autonomous programs for the Alt versions of the MountainPark listed above. 
+
+12/10/15 3:59 pm- I added the NewInitialPersonRescue Autonomous program for the Red side; the program has the robot move to the light sensor box, turn to an angle, put the "people" from the holders into the bucket on the back of the light sensor, and go back its path to central position.
