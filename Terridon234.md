@@ -27,3 +27,5 @@
 12/4/15 3:45-4:00 pm- I added Autonomous programs for the Alt versions of the MountainPark listed above. 
 
 12/10/15 3:59 pm- I added the NewInitialPersonRescue Autonomous program for the Red side; the program has the robot move to the light sensor box, turn to an angle, put the "people" from the holders into the bucket on the back of the light sensor, and go back its path to central position.
+
+1/6/16 3:35 pm- The autonomous programs "NewInitialPerson_RedNoBack, NewInitialPerson_Red, NewInitialPerson_BlueNoBack, and NewInitialPerson_Blue" have been added. These programs use their momentum to fling the "plastic people" into the box behind the light sensor, with the NoBack programs not going to back to the middle of the arena.
